@@ -25,6 +25,13 @@
 .cs-step-intro,.prose,.prose p{max-width:none}
 @media(max-width:860px){.cs-body{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:580px){.hp-shots,.hp-steps li{grid-template-columns:1fr;gap:6px}}
+.hp-scroll img{cursor:zoom-in}
+.lb{position:fixed;inset:0;width:100%;height:100%;max-width:100%;max-height:100%;margin:0;padding:0;border:0;background:rgba(20,22,20,.92)}
+.lb::backdrop{background:transparent}
+.lb-stage{width:100%;height:100%;overflow:auto;display:flex;padding:64px 16px 16px;box-sizing:border-box}
+.lb-stage img{margin:auto;max-width:100%;max-height:100%;background:#fff;cursor:zoom-in}
+.lb.full .lb-stage img{max-width:none;max-height:none;cursor:zoom-out}
+.lb-close{position:absolute;top:12px;right:16px;min-width:44px;height:44px;padding:0 16px;border-radius:22px;border:1px solid #fff;background:#1a1a17;color:#fff;font:inherit;font-size:.85rem;cursor:pointer}
 </style>
 </head>
 <body>
@@ -72,7 +79,7 @@
 
   <h3 class="cs-subhead">Ken’s story</h3>
   <div class="prose"><p>Ken has been a client for over five years, has a credit score of 780, recently switched to cheque payroll and has no Tangerine savings account. (Simplified current-state story.)</p></div>
-  <figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/ken-story.jpg" alt="Current-state client story. Ken deposits a $2,000 pay cheque and only $500 is available. He contacts Tangerine and the agent explains his client tier was reassessed. Ken feels penalized and asks for more to be released. The agent struggles to explain why and grants a one-time exception. Ken hangs up feeling it is unfair and his loyalty is not valued." style="min-width:760px"></div><figcaption>Current-state client story.</figcaption></figure>
+  <figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/ken-story.jpg" alt="Current-state client story. Ken deposits a $2,000 pay cheque and only $500 is available. He contacts Tangerine and the agent explains his client tier was reassessed. Ken feels penalized and asks for more to be released. The agent struggles to explain why and grants a one-time exception. Ken hangs up feeling it is unfair and his loyalty is not valued." style="min-width:760px"></div><figcaption>Current-state client story. Click to enlarge.</figcaption></figure>
 
   <h3 class="cs-subhead">What it cost the business</h3>
   <div class="insight-grid-2">
@@ -88,7 +95,7 @@
   <span class="cs-step-num" aria-hidden="true">02</span>
   <h2 class="cs-step-title">Uncovering the root cause</h2>
   <p class="cs-step-intro">Working with the respective business leads, I learned and gathered resources around the current hold policy: how and when money gets held, what influences how much a client gets access to, what type of funds would get held, etc.<br><br>I’ve also looked through client feedback and listened to calls to uncover where we’re seeing the highest number of complaints.</p>
-  <figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/journey-current.jpg" alt="Current-state journey map for clients without collateral. Clients call after noticing a hold or an NSF charge, try to understand why, and ask for a release; agents struggle to explain the policy and some calls are escalated. The map includes client quotes, call data and How Might We opportunities." style="min-width:1400px"></div><figcaption>Current-state journey map: client without collateral. Scroll sideways to explore.</figcaption></figure>
+  <figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/journey-current.jpg" alt="Current-state journey map for clients without collateral. Clients call after noticing a hold or an NSF charge, try to understand why, and ask for a release; agents struggle to explain the policy and some calls are escalated. The map includes client quotes, call data and How Might We opportunities." style="min-width:1400px"></div><figcaption>Current-state journey map: client without collateral. Click to enlarge.</figcaption></figure>
   <blockquote class="quote-callout"><span class="quote-callout-label">Client feedback</span><p class="quote-callout-text">“Not everyone has the luxury of not living paycheque to paycheque. A more personal approach to how you treat your clients would go a long way.”</p></blockquote>
   <h3 class="cs-subhead">Our policy didn’t match clients’ mental model</h3>
   <div class="principles-row">
@@ -107,15 +114,15 @@
     <div class="principle-card"><div class="principle-title">Recover</div><p class="principle-desc">How might we help clients recover from negative experiences, such as NSF, caused by the policy?</p></div>
     <div class="principle-card"><div class="principle-title">Prevent</div><p class="principle-desc">How might we prevent clients from going through the same experience again?</p></div>
   </div>
-  <figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/workshop.jpg" alt="Hold Policy co-creation session board: agenda, expected outcomes, client pain points, brainstorming rules, idea generation under Simplify, Recover and Prevent with voting, and a synthesis into policy changes, communication and transparency, and proactive measures." style="min-width:1800px"></div><figcaption>Co-creation session board. Scroll sideways to explore.</figcaption></figure>
+  <figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/workshop.jpg" alt="Hold Policy co-creation session board: agenda, expected outcomes, client pain points, brainstorming rules, idea generation under Simplify, Recover and Prevent with voting, and a synthesis into policy changes, communication and transparency, and proactive measures." style="min-width:1800px"></div><figcaption>Co-creation session board. Click to enlarge.</figcaption></figure>
 
   <h3 class="cs-subhead">Future-state experience</h3>
   <div class="prose"><p>The future state changes the experience from reacting to a hold to being prepared for it. Ken knows the policy from the start, sees what’s available and when the rest will be released, is warned before a payment is at risk, and can get funds released without calling. For the business, that means aiming for fewer calls and complaints, less agent time spent explaining the policy and fewer NSF reversals.</p><p>Not all of this can be built at once, so the future state became the destination for a phased recommendation: communication and education first, then prevention and automation, and finally a new Hold Policy.</p></div>
-  <figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/ken-future.jpg" alt="Future-state story across onboarding, funds deposited, and money movement and funds released. The Hold Policy is shared up front. Ken sees consistent messaging, his available balance, what is on hold and the release date; he gets alerts and a chatbot gives hold status. Before a scheduled payment he may not cover, he is notified, offered overdraft protection if eligible, and granted a one-time release without calling." style="min-width:760px"></div><figcaption>Future state: what could have been different for Ken.</figcaption></figure>
+  <figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/ken-future.jpg" alt="Future-state story across onboarding, funds deposited, and money movement and funds released. The Hold Policy is shared up front. Ken sees consistent messaging, his available balance, what is on hold and the release date; he gets alerts and a chatbot gives hold status. Before a scheduled payment he may not cover, he is notified, offered overdraft protection if eligible, and granted a one-time release without calling." style="min-width:760px"></div><figcaption>Future state: what could have been different for Ken. Click to enlarge.</figcaption></figure>
 
   <h3 class="cs-subhead">A phased recommendation</h3>
   <div class="prose"><p>Working with all stakeholders, we mapped out a future state map of what the new experience should be. With all the ideas that were prioritized by looking at impact and feasibility, I proposed the following phased approach: what are some immediate wins and what are the enhancements we can make one at a time based on resourcing.</p></div>
-  <figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/phases.jpg" alt="Phase 1, Quick Wins (Communication and Education): provide transparency and awareness on Hold Policy; reduce agent time spent educating clients and decrease related front-line calls and complaints. Phase 2, Enhancement (Prevention and Automation): help clients avoid negative experiences; decrease NSF reversal calls and fraud losses. Phase 3, Reimagine (The New Hold Policy): create a personalized approach; decrease funds release calls, reduce cheque processing time and improve NPS impact score." style="min-width:760px"></div><figcaption>Phased approach summary.</figcaption></figure>
+  <figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/phases.jpg" alt="Phase 1, Quick Wins (Communication and Education): provide transparency and awareness on Hold Policy; reduce agent time spent educating clients and decrease related front-line calls and complaints. Phase 2, Enhancement (Prevention and Automation): help clients avoid negative experiences; decrease NSF reversal calls and fraud losses. Phase 3, Reimagine (The New Hold Policy): create a personalized approach; decrease funds release calls, reduce cheque processing time and improve NPS impact score." style="min-width:760px"></div><figcaption>Phased approach summary. Click to enlarge.</figcaption></figure>
 </section>
 
 <section class="cs-section" id="s-delivery">
@@ -149,6 +156,26 @@
 const items=document.querySelectorAll('.cs-toc-item');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)items.forEach(i=>i.classList.toggle('active',i.dataset.section===e.target.id))}),{rootMargin:'-20% 0px -65% 0px'});
 document.querySelectorAll('.cs-section').forEach(s=>io.observe(s));
+</script>
+<dialog class="lb" aria-label="Enlarged image">
+  <button type="button" class="lb-close">Close ✕</button>
+  <div class="lb-stage"><img src="data:," alt=""></div>
+</dialog>
+<script>
+const lb=document.querySelector('.lb'),stage=lb.querySelector('.lb-stage'),big=stage.querySelector('img');
+function openLb(img){big.src=img.src;big.alt=img.alt;lb.classList.remove('full');lb.showModal();document.body.style.overflow='hidden';}
+document.querySelectorAll('.hp-scroll img').forEach(img=>{
+  img.tabIndex=0;img.setAttribute('role','button');img.title='Click to enlarge';
+  img.addEventListener('click',()=>openLb(img));
+  img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLb(img);}});
+});
+big.addEventListener('click',e=>{
+  const r=big.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+  if(lb.classList.toggle('full')){stage.scrollLeft=x*big.offsetWidth-stage.clientWidth/2;stage.scrollTop=y*big.offsetHeight-stage.clientHeight/2;}
+});
+stage.addEventListener('click',e=>{if(e.target===stage)lb.close();});
+lb.querySelector('.lb-close').addEventListener('click',()=>lb.close());
+lb.addEventListener('close',()=>{document.body.style.overflow='';});
 </script>
 </body>
 </html>
