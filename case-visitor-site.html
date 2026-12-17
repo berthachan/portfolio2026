@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visitor site testing case study</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.hp-fig{margin:24px 0}.hp-fig img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}
+.hp-fig figcaption{font-size:.75rem;color:var(--text-subtle);margin-top:10px}
+.hp-scroll{overflow-x:auto;margin:20px 0}.hp-scroll table{width:100%;min-width:520px;border-collapse:collapse;font-size:.82rem}
+.hp-scroll th,.hp-scroll td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--border)}
+.hp-scroll th{font-size:.63rem;letter-spacing:.18em;text-transform:uppercase;color:var(--text-ui)}
+.hp-scroll tr.on td{background:var(--bg-inset);font-weight:500}
+.hp-steps{list-style:none;margin:20px 0;display:grid;gap:10px}
+.hp-steps li{display:grid;grid-template-columns:110px 1fr;gap:16px;border:1px solid var(--border);border-radius:4px;padding:16px 18px;font-size:.88rem}
+.hp-shots{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.cs-banner-hold{background:var(--slate);color:var(--bg);min-height:280px;flex-direction:column;text-align:center;padding:48px var(--page-pad)}
+.cs-banner-hold p{font-family:var(--font-display);font-size:clamp(1.8rem,4vw,3rem);font-weight:300;line-height:1.2;max-width:760px}
+.cs-content{min-width:0}
+.cs-step-intro,.prose,.prose p{max-width:none}
+@media(max-width:860px){.cs-body{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:580px){.hp-shots,.hp-steps li{grid-template-columns:1fr;gap:6px}}
+.ob-hero{display:block;width:100%;max-width:var(--content-max);margin:0 auto;height:auto}
+.hp-scroll img{cursor:zoom-in}
+.lb{position:fixed;inset:0;width:100%;height:100%;max-width:100%;max-height:100%;margin:0;padding:0;border:0;background:rgba(20,22,20,.92)}
+.lb::backdrop{background:transparent}
+.lb-stage{width:100%;height:100%;overflow:auto;display:flex;padding:64px 16px 16px;box-sizing:border-box}
+.lb-stage img{margin:auto;max-width:100%;max-height:100%;background:#fff;cursor:zoom-in}
+.lb.full .lb-stage img{max-width:none;max-height:none;cursor:zoom-out}
+.lb-close{position:absolute;top:12px;right:16px;min-width:44px;height:44px;padding:0 16px;border-radius:22px;border:1px solid #fff;background:#1a1a17;color:#fff;font:inherit;font-size:.85rem;cursor:pointer}
+.rd-title{font-family:var(--font-display);font-size:1.25rem;font-weight:400;color:var(--text);margin:36px 0 14px}
+.rd-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rd-card{border:1px solid var(--border);border-radius:4px;padding:18px 20px;font-size:.86rem;line-height:1.7;color:var(--text-muted)}
+.rd-card strong{display:block;font-size:.95rem;font-weight:600;color:var(--text);margin-bottom:4px}
+.rd-label{display:block;font-size:.63rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--text-ui);margin-bottom:6px}
+.rd-more{margin-top:14px;font-size:.86rem;color:var(--text-muted)}
+.rd-more summary{cursor:pointer;font-weight:600;color:var(--text);padding:10px 0}
+.rd-more .rd-grid{margin-top:6px}
+.rd-more ul{padding-left:18px;line-height:1.7}
+@media(max-width:580px){.rd-grid{grid-template-columns:minmax(0,1fr)}}
+.rd-grid.rs-three{grid-template-columns:repeat(3,1fr)}@media(max-width:860px){.rd-grid.rs-three{grid-template-columns:minmax(0,1fr)}}
+.rs-flow{display:grid;gap:10px;margin:16px 0}
+.rs-start{border:1px solid var(--text);border-radius:4px;padding:14px 18px;font-size:.9rem;text-align:center}
+.rs-row{display:grid;grid-template-columns:1fr 1.3fr 1.3fr;border:1px solid var(--border);border-radius:4px;font-size:.84rem;line-height:1.6;color:var(--text-muted)}
+.rs-row>div{padding:14px 16px}.rs-row>div+div{border-left:1px solid var(--border)}
+.rs-row strong{color:var(--text)}
+.hp-scroll td.num,.hp-scroll th.num{text-align:right;font-variant-numeric:tabular-nums}
+.rs-note{font-size:.75rem;color:var(--text-subtle)}
+@media(max-width:580px){.rs-row{grid-template-columns:minmax(0,1fr)}.rs-row>div+div{border-left:0;border-top:1px solid var(--border)}}
+</style>
+</head>
+<body>
+<nav class="site-nav">
+  <a href="index.html" class="nav-logo">bc.</a>
+  <div class="nav-links"><a href="index.html#work">Work</a><a href="https://www.linkedin.com/in/berthaclchan/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+</nav>
+
+<header class="cs-hero">
+  <div class="cs-hero-meta"><span class="cs-category">UX Research</span><span class="cs-meta-dot">·</span><span class="cs-category">Usability Testing</span><span class="cs-meta-dot">·</span><span class="cs-category">Tangerine</span></div>
+  <h1 class="cs-title">Testing a new visitor site, end to end</h1>
+  <p class="prose" style="font-size:1rem;max-width:none">Can prospective clients find what they need on a redesigned site, and how do they browse it? I combined a survey with usability tests across the homepage, campaign page and product pages, then turned the evidence into recommendations each team could act on.</p>
+  <div class="cs-summary-grid"><div class="cs-summary-cell"><span class="cs-summary-label">My Role</span><span class="cs-summary-value">Researcher</span></div><div class="cs-summary-cell"><span class="cs-summary-label">Date</span><span class="cs-summary-value">December 2023</span></div><div class="cs-summary-cell"><span class="cs-summary-label">Method</span><span class="cs-summary-value">Survey and unmoderated usability testing</span></div><div class="cs-summary-cell"><span class="cs-summary-label">Deliverables</span><span class="cs-summary-value">Full research report and recommendations playback</span></div></div>
+</header>
+<div class="cs-body">
+<nav class="cs-toc" aria-label="Page sections"><a href="#s-question" class="cs-toc-item active" data-section="s-question"><span class="cs-toc-num">01</span><span class="cs-toc-label">Why</span></a><a href="#s-design" class="cs-toc-item" data-section="s-design"><span class="cs-toc-num">02</span><span class="cs-toc-label">Study design</span></a><a href="#s-themes" class="cs-toc-item" data-section="s-themes"><span class="cs-toc-num">03</span><span class="cs-toc-label">Themes</span></a><a href="#s-findings" class="cs-toc-item" data-section="s-findings"><span class="cs-toc-num">04</span><span class="cs-toc-label">Observations</span></a><a href="#s-recs" class="cs-toc-item" data-section="s-recs"><span class="cs-toc-num">05</span><span class="cs-toc-label">Recommendations</span></a><a href="#s-report" class="cs-toc-item" data-section="s-report"><span class="cs-toc-num">06</span><span class="cs-toc-label">Reporting</span></a></nav>
+<main class="cs-content">
+<section class="cs-section" id="s-question"><span class="cs-step-num" aria-hidden="true">01</span><h2 class="cs-step-title">Why I did this</h2><p class="cs-step-intro">A new visitor site (the pages people see before becoming clients) was being designed. I tested it end to end to find where to refine it, continuing a test-and-iterate approach where insights from earlier homepage and moderated research fed into each new version.</p><h3 class="rd-title">Research focus</h3><div class="prose"><p>Is the information on the new site easy to find, and how do people browse it?</p></div></section>
+<section class="cs-section" id="s-design"><span class="cs-step-num" aria-hidden="true">02</span><h2 class="cs-step-title">Study design</h2><p class="cs-step-intro">A survey for breadth, and three unmoderated, scenario-based usability tests to watch people use the prototype. Every task started on the prototype’s homepage, to mimic browsing a live site.</p><div class="rd-grid"><div class="rd-card"><span class="rd-label">Survey</span><strong>71 responses</strong>People aged 18 to 35.</div><div class="rd-card"><span class="rd-label">Scenario-based usability tests</span><strong>3 tests × 15 participants</strong>Aged 18 to 35, and not Tangerine clients.</div></div><h3 class="rd-title">What was tested</h3><div class="rd-grid rs-three"><div class="rd-card"><strong>Homepage and campaign page</strong>Learning about the bank and its offer.</div><div class="rd-card"><strong>Credit card and GIC pages</strong>Finding what you need before applying.</div><div class="rd-card"><strong>Chequing and savings pages</strong>Comparing accounts, fees and rates.</div></div><h3 class="rd-title">In each session</h3><ul class="hp-steps"><li><strong>Before</strong><span>A screener and a pre-task questionnaire.</span></li><li><strong>During</strong><span>Scenarios such as “Imagine you want to learn more about the Tangerine Credit Card. Show us where you would go.” Screens and audio were recorded.</span></li><li><strong>After</strong><span>A post-task questionnaire.</span></li></ul></section>
+<section class="cs-section" id="s-themes"><span class="cs-step-num" aria-hidden="true">03</span><h2 class="cs-step-title">Three themes across every page</h2><p class="cs-step-intro">Before the page-by-page detail, I pulled out what applied everywhere, and why each one mattered to the business.</p><div class="rd-grid rs-three"><div class="rd-card"><strong>Keep pages contextual and streamlined</strong>Cut repeated information and anything unrelated to what the page offers. Long desktop pages would likely hurt mobile, where many participants browse (31%) and read product details (41%), out of 116.</div><div class="rd-card"><strong>Order content by importance</strong>People arrive with a few things they want to find. Put those first, and check that key details such as fees and eligibility are there.</div><div class="rd-card"><strong>Plan for multiple promotions</strong>Offers are often the first or second thing prospects read. Decide where each one appears, so people can tell which is best for them.</div></div></section>
+<section class="cs-section" id="s-findings"><span class="cs-step-num" aria-hidden="true">04</span><h2 class="cs-step-title">What I observed</h2><p class="cs-step-intro">I paired what people did with what they said, and noted where a larger study agreed or disagreed.</p><h3 class="rd-title">Finding things</h3><ul class="hp-steps"><li><strong>Homepage</strong><span>9 of 15 scrolled to the product offerings and stopped there first.</span></li><li><strong>Credit card</strong><span>Only 4 of 15 found it under “Spend” straight away. A larger card-sorting study (n=89) grouped it there 70% of the time.</span></li><li><strong>Savings</strong><span>11 of 15 found it under “Save” on the first try, in line with 99% in the card sort.</span></li></ul><h3 class="rd-title">Understanding things</h3><ul class="hp-steps"><li><strong>Get Started</strong><span>People were unsure what it would do: book an appointment, check eligibility or start sign-up.</span></li><li><strong>Learn</strong><span>People did not know what it meant, though they expected information about Tangerine there.</span></li><li><strong>Rewards</strong><span>6 of 15 were confused by the “2 vs. 3 categories” explanation.</span></li></ul><blockquote class="quote-callout" style="margin-top:16px"><span class="quote-callout-label">Participant</span><p class="quote-callout-text">“I’m not understanding what the 2v.3 categories mean. It’s confusing. But I do like that there’s a breakdown of all the categories available.”</p></blockquote><h3 class="rd-title">What worked</h3><div class="prose"><p>Summaries at the top of product pages gave people most of what they needed, and the savings goals and calculator helped them connect saving to a goal.</p></div></section>
+<section class="cs-section" id="s-recs"><span class="cs-step-num" aria-hidden="true">05</span><h2 class="cs-step-title">Recommendations</h2><p class="cs-step-intro">I sorted recommendations by page and by who would act on them, so each team could pick up its own.</p><ul class="hp-steps"><li><strong>Homepage</strong><span><b>Marketing and design:</b> make the alert bar harder to miss, and plan how multiple offers are shown.<br><b>Content:</b> make “Learn” clearer or add “About Us”.</span></li><li><strong>Campaign</strong><span><b>Marketing and content:</b> drop what did not affect the decision, and move automatic transfer set-up to reminder emails after onboarding.</span></li><li><strong>Credit card</strong><span><b>Product:</b> show eligibility before people start applying.<br><b>Marketing, design and content:</b> rework how reward categories are explained.</span></li><li><strong>GIC</strong><span><b>Product:</b> show eligibility, and answer what happens with early withdrawal, a change of mind and maturity.</span></li><li><strong>Savings</strong><span><b>Product:</b> add a fees table, like the chequing page has.</span></li><li><strong>Chequing</strong><span><b>Product:</b> move the fees table up, and move the rates table down or remove it.</span></li></ul></section>
+<section class="cs-section" id="s-report"><span class="cs-step-num" aria-hidden="true">06</span><h2 class="cs-step-title">How I report insights</h2><p class="cs-step-intro">Alongside a short deck of key recommendations, I wrote the full report as one visual page per study instead of a traditional deck.</p><div class="rd-grid"><div class="rd-card"><strong>Evidence in context</strong>Each observation sits beside the part of the screen it is about, with participants’ own words linked to it.</div><div class="rd-card"><strong>Scannable layers</strong>What stood out first, then key observations, then takeaways and opportunities.</div></div><figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/vs-report.jpg" alt="One-page research playback in three parts: Get Started and campaign page; credit card and GIC product pages; chequing and savings product pages. Each shows page screenshots annotated with participant quotes, what stood out, key observations and recommendations." style="min-width:760px"></div><figcaption>The full report. Click to enlarge, then click again to read it at full size.</figcaption></figure></section>
+</main>
+</div>
+
+<div class="next-project-bar"><div><span class="next-label">Next Project</span><div class="next-title">Onboarding Revamp Pitch</div></div><a href="case-onboarding.html" class="btn">View Case Study →</a></div>
+<footer class="site-footer"><span class="footer-logo">bc.</span><span class="footer-copy">All Rights Reserved</span></footer>
+<script>
+const items=document.querySelectorAll('.cs-toc-item');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)items.forEach(i=>i.classList.toggle('active',i.dataset.section===e.target.id))}),{rootMargin:'-20% 0px -65% 0px'});
+document.querySelectorAll('.cs-section').forEach(s=>io.observe(s));
+</script>
+<dialog class="lb" aria-label="Enlarged image">
+  <button type="button" class="lb-close">Close ✕</button>
+  <div class="lb-stage"><img src="data:," alt=""></div>
+</dialog>
+<script>
+const lb=document.querySelector('.lb'),stage=lb.querySelector('.lb-stage'),big=stage.querySelector('img');
+function openLb(img){big.src=img.src;big.alt=img.alt;lb.classList.remove('full');lb.showModal();document.body.style.overflow='hidden';}
+document.querySelectorAll('.hp-scroll img').forEach(img=>{
+  img.tabIndex=0;img.setAttribute('role','button');img.title='Click to enlarge';
+  img.addEventListener('click',()=>openLb(img));
+  img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLb(img);}});
+});
+big.addEventListener('click',e=>{
+  const r=big.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+  if(lb.classList.toggle('full')){stage.scrollLeft=x*big.offsetWidth-stage.clientWidth/2;stage.scrollTop=y*big.offsetHeight-stage.clientHeight/2;}
+});
+stage.addEventListener('click',e=>{if(e.target===stage)lb.close();});
+lb.querySelector('.lb-close').addEventListener('click',()=>lb.close());
+lb.addEventListener('close',()=>{document.body.style.overflow='';});
+</script>
+</body>
+</html>
