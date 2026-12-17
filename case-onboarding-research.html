@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Onboarding method research case study</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.hp-fig{margin:24px 0}.hp-fig img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}
+.hp-fig figcaption{font-size:.75rem;color:var(--text-subtle);margin-top:10px}
+.hp-scroll{overflow-x:auto;margin:20px 0}.hp-scroll table{width:100%;min-width:520px;border-collapse:collapse;font-size:.82rem}
+.hp-scroll th,.hp-scroll td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--border)}
+.hp-scroll th{font-size:.63rem;letter-spacing:.18em;text-transform:uppercase;color:var(--text-ui)}
+.hp-scroll tr.on td{background:var(--bg-inset);font-weight:500}
+.hp-steps{list-style:none;margin:20px 0;display:grid;gap:10px}
+.hp-steps li{display:grid;grid-template-columns:110px 1fr;gap:16px;border:1px solid var(--border);border-radius:4px;padding:16px 18px;font-size:.88rem}
+.hp-shots{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.cs-banner-hold{background:var(--slate);color:var(--bg);min-height:280px;flex-direction:column;text-align:center;padding:48px var(--page-pad)}
+.cs-banner-hold p{font-family:var(--font-display);font-size:clamp(1.8rem,4vw,3rem);font-weight:300;line-height:1.2;max-width:760px}
+.cs-content{min-width:0}
+.cs-step-intro,.prose,.prose p{max-width:none}
+@media(max-width:860px){.cs-body{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:580px){.hp-shots,.hp-steps li{grid-template-columns:1fr;gap:6px}}
+.ob-hero{display:block;width:100%;max-width:var(--content-max);margin:0 auto;height:auto}
+.hp-scroll img{cursor:zoom-in}
+.lb{position:fixed;inset:0;width:100%;height:100%;max-width:100%;max-height:100%;margin:0;padding:0;border:0;background:rgba(20,22,20,.92)}
+.lb::backdrop{background:transparent}
+.lb-stage{width:100%;height:100%;overflow:auto;display:flex;padding:64px 16px 16px;box-sizing:border-box}
+.lb-stage img{margin:auto;max-width:100%;max-height:100%;background:#fff;cursor:zoom-in}
+.lb.full .lb-stage img{max-width:none;max-height:none;cursor:zoom-out}
+.lb-close{position:absolute;top:12px;right:16px;min-width:44px;height:44px;padding:0 16px;border-radius:22px;border:1px solid #fff;background:#1a1a17;color:#fff;font:inherit;font-size:.85rem;cursor:pointer}
+.rd-title{font-family:var(--font-display);font-size:1.25rem;font-weight:400;color:var(--text);margin:36px 0 14px}
+.rd-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rd-card{border:1px solid var(--border);border-radius:4px;padding:18px 20px;font-size:.86rem;line-height:1.7;color:var(--text-muted)}
+.rd-card strong{display:block;font-size:.95rem;font-weight:600;color:var(--text);margin-bottom:4px}
+.rd-label{display:block;font-size:.63rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--text-ui);margin-bottom:6px}
+.rd-more{margin-top:14px;font-size:.86rem;color:var(--text-muted)}
+.rd-more summary{cursor:pointer;font-weight:600;color:var(--text);padding:10px 0}
+.rd-more .rd-grid{margin-top:6px}
+.rd-more ul{padding-left:18px;line-height:1.7}
+@media(max-width:580px){.rd-grid{grid-template-columns:minmax(0,1fr)}}
+.rd-grid.rs-three{grid-template-columns:repeat(3,1fr)}@media(max-width:860px){.rd-grid.rs-three{grid-template-columns:minmax(0,1fr)}}
+.rs-flow{display:grid;gap:10px;margin:16px 0}
+.rs-start{border:1px solid var(--text);border-radius:4px;padding:14px 18px;font-size:.9rem;text-align:center}
+.rs-row{display:grid;grid-template-columns:1fr 1.3fr 1.3fr;border:1px solid var(--border);border-radius:4px;font-size:.84rem;line-height:1.6;color:var(--text-muted)}
+.rs-row>div{padding:14px 16px}.rs-row>div+div{border-left:1px solid var(--border)}
+.rs-row strong{color:var(--text)}
+.hp-scroll td.num,.hp-scroll th.num{text-align:right;font-variant-numeric:tabular-nums}
+.rs-note{font-size:.75rem;color:var(--text-subtle)}
+@media(max-width:580px){.rs-row{grid-template-columns:minmax(0,1fr)}.rs-row>div+div{border-left:0;border-top:1px solid var(--border)}}
+</style>
+</head>
+<body>
+<nav class="site-nav">
+  <a href="index.html" class="nav-logo">bc.</a>
+  <div class="nav-links"><a href="index.html#work">Work</a><a href="https://www.linkedin.com/in/berthaclchan/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+</nav>
+
+<header class="cs-hero">
+  <div class="cs-hero-meta"><span class="cs-category">UX Research</span><span class="cs-meta-dot">·</span><span class="cs-category">Onboarding</span><span class="cs-meta-dot">·</span><span class="cs-category">Tangerine</span></div>
+  <h1 class="cs-title">Can copy get people onto the app?</h1>
+  <p class="prose" style="font-size:1rem;max-width:none">A study with 300 prospective clients on how page content affects the way they choose to onboard. The answer was that it barely does: people go with the method they already prefer, which shifted the recommendation from better copy to clearer choice and a better web experience.</p>
+  <div class="cs-summary-grid"><div class="cs-summary-cell"><span class="cs-summary-label">My Role</span><span class="cs-summary-value">Researcher, with one research partner</span></div><div class="cs-summary-cell"><span class="cs-summary-label">Method</span><span class="cs-summary-value">Click test and survey in UserZoom, quantitative and qualitative</span></div><div class="cs-summary-cell"><span class="cs-summary-label">Participants</span><span class="cs-summary-value">300 digital banking prospects, three versions</span></div><div class="cs-summary-cell"><span class="cs-summary-label">Deliverables</span><span class="cs-summary-value">Research design, playback, recommendations</span></div></div>
+</header>
+<div class="cs-body">
+<nav class="cs-toc" aria-label="Page sections"><a href="#s-question" class="cs-toc-item active" data-section="s-question"><span class="cs-toc-num">01</span><span class="cs-toc-label">Question</span></a><a href="#s-design" class="cs-toc-item" data-section="s-design"><span class="cs-toc-num">02</span><span class="cs-toc-label">Study design</span></a><a href="#s-results" class="cs-toc-item" data-section="s-results"><span class="cs-toc-num">03</span><span class="cs-toc-label">Results</span></a><a href="#s-why" class="cs-toc-item" data-section="s-why"><span class="cs-toc-num">04</span><span class="cs-toc-label">Why</span></a><a href="#s-age" class="cs-toc-item" data-section="s-age"><span class="cs-toc-num">05</span><span class="cs-toc-label">Age</span></a><a href="#s-recs" class="cs-toc-item" data-section="s-recs"><span class="cs-toc-num">06</span><span class="cs-toc-label">Recommendations</span></a></nav>
+<main class="cs-content">
+<section class="cs-section" id="s-question"><span class="cs-step-num" aria-hidden="true">01</span><h2 class="cs-step-title">The question</h2><p class="cs-step-intro">Tangerine wanted more people to onboard in the mobile app, so web sign-up started by asking them to scan a QR code to download it. Internal teams were focused on how to drive more scans. We were asked to test whether the wording on that “app start” page made the difference.</p><h3 class="rd-title">Research focus</h3><div class="rd-grid rs-three"><div class="rd-card"><strong>Which version works best</strong>Which of three app start pages gets the most people to scan and onboard in the app.</div><div class="rd-card"><strong>Why it works</strong>What makes people more likely to scan with the most successful version.</div><div class="rd-card"><strong>Who prefers what</strong>Device preferences for onboarding across age groups.</div></div><figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/qr-versions.jpg" alt="Three versions of the app start page, each with a QR code. Version 1: Get your phone ready. Version 2: Mobile’s the key. Version 3: Easier. Faster. QR clicks 43%, 44% and 36%; web clicks 43%, 45% and 55%." style="min-width:760px"></div><figcaption>The three content variations tested. Click to enlarge.</figcaption></figure></section>
+<section class="cs-section" id="s-design"><span class="cs-step-num" aria-hidden="true">02</span><h2 class="cs-step-title">Study design</h2><p class="cs-step-intro">A 10-minute survey in UserZoom that combined quantitative and qualitative questions. It opened with a click test, then asked people why they did what they did.</p><div class="rd-grid"><div class="rd-card"><span class="rd-label">Sample</span><strong>300 active digital banking prospects</strong>100 participants per version of the screen.</div><div class="rd-card"><span class="rd-label">Quotas per version</span><strong>18–25 (n=25) · 26–35 (n=25) · 36+ (n=50)</strong>The same age mix for each version.</div></div><h3 class="rd-title">Task 1: click test and follow-up</h3><div class="rs-flow"><div class="rs-start">“Click on what you would do next to proceed.”</div><div class="rs-row"><div><span class="rd-label">Clicked</span><strong>QR code or app store button</strong></div><div><span class="rd-label">Then asked</span>Why the QR code? Why download the app?</div><div><span class="rd-label">After a close-up of the screen</span>Did you realize you could onboard on web? If yes, why continue with the app? If not, would you have changed how you onboarded?</div></div><div class="rs-row"><div><span class="rd-label">Clicked</span><strong>Continue on web</strong></div><div><span class="rd-label">Then asked</span>Why web?</div><div><span class="rd-label">After a close-up of the screen</span>Did you realize you could onboard in the app? If yes, why continue on web? If not, would you have changed how you onboarded?</div></div><div class="rs-row"><div><span class="rd-label">Clicked</span><strong>Somewhere else</strong></div><div><span class="rd-label">Then asked</span>Why there?</div><div><span class="rd-label">After a close-up of the screen</span>Did you realize you could download the app or continue on web? Why didn’t you choose either?</div></div></div><h3 class="rd-title">Task 2: past preference</h3><div class="prose"><p>Separately from the screen, we asked how people had preferred to sign up with a bank in the past (web, mobile app, branch or phone) and why. This let us compare what they did in the test with what they usually do.</p></div></section>
+<section class="cs-section" id="s-results"><span class="cs-step-num" aria-hidden="true">03</span><h2 class="cs-step-title">What happened</h2><p class="cs-step-intro">None of the three versions got more QR code clicks than web clicks.</p><div class="hp-scroll"><table style="min-width:420px"><tr><th></th><th class="num">Version 1</th><th class="num">Version 2</th><th class="num">Version 3</th></tr><tr><td><strong>QR code</strong></td><td class="num">43%</td><td class="num">44%</td><td class="num">36%</td></tr><tr><td><strong>Continue on web</strong></td><td class="num">43%</td><td class="num">45%</td><td class="num">55%</td></tr><tr><td><strong>App store button</strong></td><td class="num">10%</td><td class="num">10%</td><td class="num">8%</td></tr><tr><td><strong>Elsewhere</strong></td><td class="num">4%</td><td class="num">1%</td><td class="num">1%</td></tr></table></div><div class="prose"><p>Between 85% and 91% of people who chose web knew the app was an option. But 18% to 40% of people who clicked the QR code had not noticed they could continue on web, and some said they would have chosen differently. The prominence of the QR code may have led people past the method they preferred.</p></div></section>
+<section class="cs-section" id="s-why"><span class="cs-step-num" aria-hidden="true">04</span><h2 class="cs-step-title">Why people chose</h2><p class="cs-step-intro">The wording was not what moved people. Their choice came from long-standing preferences: ease, comfort, control, security and familiarity.</p><h3 class="rd-title">Scanning the QR code</h3><div class="prose"><p>The main reasons were that it “will take me where I need to go” and that an app is the fastest or easiest way to sign up. Only 5% to 7% of people who clicked it said it was because of what the page told them.</p></div><blockquote class="quote-callout" style="margin-top:16px"><span class="quote-callout-label">Participant</span><p class="quote-callout-text">“I assume it will take me to where I need to go.”</p></blockquote><h3 class="rd-title">Staying on web</h3><div class="prose"><p>Web felt better in some way (ease, convenience, security, a bigger screen). Some did not want the extra step of switching devices, and some wanted to try the bank on web before committing to an app.</p></div><blockquote class="quote-callout" style="margin-top:16px"><span class="quote-callout-label">Participant</span><p class="quote-callout-text">“If I was already on the web anyway I would want to continue on the web instead of adding the extra step of downloading an app.”</p></blockquote><blockquote class="quote-callout" style="margin-top:16px"><span class="quote-callout-label">Participant</span><p class="quote-callout-text">“I feel more in control via laptop. I can see more options. I feel like I may miss something on my phone screen.”</p></blockquote></section>
+<section class="cs-section" id="s-age"><span class="cs-step-num" aria-hidden="true">05</span><h2 class="cs-step-title">Age was not the answer</h2><p class="cs-step-intro">Younger people did not show a stronger preference for app onboarding, and there was no discernible trend in clicks by age.</p><h3 class="rd-title">Preferred way to sign up, all versions</h3><div class="hp-scroll"><table style="min-width:420px"><tr><th></th><th class="num">18–25</th><th class="num">26–35</th><th class="num">36+</th></tr><tr><td><strong>Web</strong></td><td class="num">38%</td><td class="num">44%</td><td class="num">48%</td></tr><tr><td><strong>Branch</strong></td><td class="num">45%</td><td class="num">29%</td><td class="num">41%</td></tr><tr><td><strong>Mobile app</strong></td><td class="num">16%</td><td class="num">27%</td><td class="num">11%</td></tr><tr><td><strong>Phone</strong></td><td class="num">1%</td><td class="num">0%</td><td class="num">0%</td></tr></table></div><div class="prose"><p>The app ranked below web and branch for every age group. Branch was the top choice for 18–25, and web for both older groups.</p></div></section>
+<section class="cs-section" id="s-recs"><span class="cs-step-num" aria-hidden="true">06</span><h2 class="cs-step-title">Recommendations</h2><p class="cs-step-intro">Our advice was to stop trying to win with copy, make both paths clear, and let people choose the one that suits them.</p><h3 class="rd-title">Immediate</h3><figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/qr-recommendations.jpg" alt="Recommended screen with three changes: copy that directs prospects to the method that works best for them; equal prominence for continue on web and scan QR code; reassurance that app onboarding is the same as web with nothing missing." style="min-width:760px"></div><figcaption>Recommended changes to the app start page. Click to enlarge.</figcaption></figure><h3 class="rd-title">Longer term</h3><div class="rd-grid"><div class="rd-card"><strong>Improve web onboarding</strong>Make it as fast, smooth and easy as the app. For some people it is a trial run before the app; others do not want the app at all.</div><div class="rd-card"><strong>Keep digging into the “why”</strong>Build it into upcoming end-to-end onboarding research, to learn how more clients could be brought to app onboarding over time.</div></div></section>
+</main>
+</div>
+
+<div class="next-project-bar"><div><span class="next-label">Next Project</span><div class="next-title">Tangerine Hold Policy</div></div><a href="case-hold-policy.html" class="btn">View Case Study →</a></div>
+<footer class="site-footer"><span class="footer-logo">bc.</span><span class="footer-copy">All Rights Reserved</span></footer>
+<script>
+const items=document.querySelectorAll('.cs-toc-item');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)items.forEach(i=>i.classList.toggle('active',i.dataset.section===e.target.id))}),{rootMargin:'-20% 0px -65% 0px'});
+document.querySelectorAll('.cs-section').forEach(s=>io.observe(s));
+</script>
+<dialog class="lb" aria-label="Enlarged image">
+  <button type="button" class="lb-close">Close ✕</button>
+  <div class="lb-stage"><img src="data:," alt=""></div>
+</dialog>
+<script>
+const lb=document.querySelector('.lb'),stage=lb.querySelector('.lb-stage'),big=stage.querySelector('img');
+function openLb(img){big.src=img.src;big.alt=img.alt;lb.classList.remove('full');lb.showModal();document.body.style.overflow='hidden';}
+document.querySelectorAll('.hp-scroll img').forEach(img=>{
+  img.tabIndex=0;img.setAttribute('role','button');img.title='Click to enlarge';
+  img.addEventListener('click',()=>openLb(img));
+  img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLb(img);}});
+});
+big.addEventListener('click',e=>{
+  const r=big.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+  if(lb.classList.toggle('full')){stage.scrollLeft=x*big.offsetWidth-stage.clientWidth/2;stage.scrollTop=y*big.offsetHeight-stage.clientHeight/2;}
+});
+stage.addEventListener('click',e=>{if(e.target===stage)lb.close();});
+lb.querySelector('.lb-close').addEventListener('click',()=>lb.close());
+lb.addEventListener('close',()=>{document.body.style.overflow='';});
+</script>
+</body>
+</html>
