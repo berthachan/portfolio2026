@@ -18,6 +18,10 @@
 .cs-banner-hold{background:var(--slate);color:var(--bg);min-height:280px;flex-direction:column;text-align:center;padding:48px var(--page-pad)}
 .cs-banner-hold p{font-family:var(--font-display);font-size:clamp(1.8rem,4vw,3rem);font-weight:300;line-height:1.2;max-width:760px}
 .cs-content{min-width:0}
+.hp-stat{display:flex;align-items:center;flex-wrap:wrap;gap:16px 32px;margin:8px 0}
+.hp-stat-num{font-family:var(--font-display);font-size:clamp(4rem,9vw,6.5rem);font-weight:300;line-height:1;color:var(--text)}
+.hp-stat p{flex:1;min-width:220px;font-size:.95rem;line-height:1.8;color:var(--text-muted)}
+.hp-stat strong{display:block;font-weight:600;color:var(--text)}
 .cs-step-intro,.prose,.prose p{max-width:none}
 @media(max-width:860px){.cs-body{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:580px){.hp-shots,.hp-steps li{grid-template-columns:1fr;gap:6px}}
@@ -126,7 +130,7 @@
 <section class="cs-section" id="s-results">
   <span class="cs-step-num" aria-hidden="true">05</span>
   <h2 class="cs-step-title">Results since then</h2>
-  <div class="metrics-card"><div class="metric-cell" style="grid-column:1/-1"><span class="metric-tag">Hold Policy calls</span><span class="metric-value">−37%</span><span class="metric-label">Decrease since the work began</span></div></div>
+  <div class="hp-stat"><span class="hp-stat-num">37%</span><p><strong>Fewer Hold Policy calls since this work began.</strong> These calls had made up 10–13% of monthly call volume, with 70% of agents’ time on them spent explaining the policy.</p></div>
   <h3 class="cs-subhead">There is more to do</h3>
   <div class="prose"><ul>
     <li>Self-serve funds release.</li>
