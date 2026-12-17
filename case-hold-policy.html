@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hold Policy case study</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.hp-fig{margin:24px 0}.hp-fig img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}
+.hp-fig figcaption{font-size:.75rem;color:var(--text-subtle);margin-top:10px}
+.hp-scroll{overflow-x:auto;margin:20px 0}.hp-scroll table{width:100%;min-width:520px;border-collapse:collapse;font-size:.82rem}
+.hp-scroll th,.hp-scroll td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--border)}
+.hp-scroll th{font-size:.63rem;letter-spacing:.18em;text-transform:uppercase;color:var(--text-ui)}
+.hp-scroll tr.on td{background:var(--bg-inset);font-weight:500}
+.hp-steps{list-style:none;margin:20px 0;display:grid;gap:10px}
+.hp-steps li{display:grid;grid-template-columns:110px 1fr;gap:16px;border:1px solid var(--border);border-radius:4px;padding:16px 18px;font-size:.88rem}
+.hp-shots{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.cs-banner-hold{background:var(--slate);color:var(--bg);min-height:280px;flex-direction:column;text-align:center;padding:48px var(--page-pad)}
+.cs-banner-hold p{font-family:var(--font-display);font-size:clamp(1.8rem,4vw,3rem);font-weight:300;line-height:1.2;max-width:760px}
+.cs-content{min-width:0}
+@media(max-width:860px){.cs-body{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:580px){.hp-shots,.hp-steps li{grid-template-columns:1fr;gap:6px}}
+</style>
+</head>
+<body>
+<nav class="site-nav">
+  <a href="index.html" class="nav-logo">bc.</a>
+  <div class="nav-links"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="https://www.linkedin.com/in/berthaclchan/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+</nav>
+
+<header class="cs-hero">
+  <div class="cs-hero-meta"><span class="cs-category">Service Design</span><span class="cs-meta-dot">·</span><span class="cs-category">Banking</span><span class="cs-meta-dot">·</span><span class="cs-category">Tangerine</span></div>
+  <h1 class="cs-title">Making cheque holds<br>understandable</h1>
+  <p class="prose" style="max-width:640px;font-size:1rem;">Tangerine’s Hold Policy was a top 10 NPS detractor and call driver. We traced why clients felt penalized, then set out a phased plan to explain, prevent and rethink holds.</p>
+  <div class="cs-summary-grid">
+    <div class="cs-summary-cell"><span class="cs-summary-label">Company</span><span class="cs-summary-value">Tangerine</span></div>
+    <div class="cs-summary-cell"><span class="cs-summary-label">My Role</span><span class="cs-summary-value">Sr. Manager of Service Design</span></div>
+    <div class="cs-summary-cell"><span class="cs-summary-label">Team Included</span><span class="cs-summary-value">Service Designer, Product Designer, Business Leads, Ops Lead</span></div>
+    <div class="cs-summary-cell"><span class="cs-summary-label">Outcome</span><span class="cs-summary-value accent">37% fewer Hold Policy calls</span></div>
+  </div>
+</header>
+
+<div class="cs-banner cs-banner-hold"><p>“Why can I only use $500 of my $2,000 pay cheque?”</p><span class="cs-category" style="color:var(--cream);margin-top:16px">Ken’s question, from the client story</span></div>
+
+<div class="cs-body">
+<nav class="cs-toc" aria-label="Page sections">
+  <a href="#s-context" class="cs-toc-item active" data-section="s-context"><span class="cs-toc-num">01</span><span class="cs-toc-label">Context</span></a>
+  <a href="#s-discovery" class="cs-toc-item" data-section="s-discovery"><span class="cs-toc-num">02</span><span class="cs-toc-label">Discovery</span></a>
+  <a href="#s-solutions" class="cs-toc-item" data-section="s-solutions"><span class="cs-toc-num">03</span><span class="cs-toc-label">Solutions</span></a>
+  <a href="#s-delivery" class="cs-toc-item" data-section="s-delivery"><span class="cs-toc-num">04</span><span class="cs-toc-label">Delivery</span></a>
+  <a href="#s-results" class="cs-toc-item" data-section="s-results"><span class="cs-toc-num">05</span><span class="cs-toc-label">Results</span></a>
+</nav>
+
+<main class="cs-content">
+<section class="cs-section" id="s-context">
+  <span class="cs-step-num" aria-hidden="true">01</span>
+  <h2 class="cs-step-title">Context</h2>
+  <p class="cs-step-intro">A hold lets a bank keep a non-guaranteed deposit for five business days while it clears. It is common in banking, and at Tangerine it kept driving complaints.</p>
+  <span class="cs-eyebrow">Active CX priorities</span>
+  <div class="hp-scroll"><table>
+    <tr><th>Rank</th><th>Priority</th><th>Key areas</th><th>RTNPS impact</th></tr>
+    <tr><td>1</td><td>Fraud</td><td>Notification, real-time reporting, case management</td><td>−4.89</td></tr>
+    <tr class="on"><td>2</td><td>Hold Policy</td><td>Education, notification, funds release, overdraft and NSF impact</td><td>−1.35</td></tr>
+    <tr><td>3</td><td>Login</td><td>Passwords, credential management, threat detection</td><td>−0.86</td></tr>
+    <tr><td>4</td><td>Usability</td><td>Loading time, way-finding, omni-experience</td><td>−1.59</td></tr>
+  </table></div>
+
+  <h3 class="cs-subhead">Ken’s story</h3>
+  <div class="prose"><p>Ken has been a client for over five years, has a credit score of 780, recently switched to cheque payroll and has no Tangerine savings account. (Simplified current-state story.)</p></div>
+  <ol class="hp-steps">
+    <li><strong>Deposit</strong><span>Ken deposits a $2,000 pay cheque. Only $500 is available immediately, unlike before.</span></li>
+    <li><strong>First call</strong><span>The agent explains that his client tier was reassessed, which lowered his release limit to $500.</span></li>
+    <li><strong>Pushback</strong><span>Ken feels penalized although he did nothing “wrong”, and asks for more money to be released.</span></li>
+    <li><strong>Exception</strong><span>The agent struggles to explain why or how to prevent it, and grants a one-time release.</span></li>
+    <li><strong>Hang up</strong><span>Ken worries about bills, finds it unfair and feels his loyalty isn’t valued.</span></li>
+  </ol>
+
+  <h3 class="cs-subhead">What it cost the business</h3>
+  <div class="insight-grid-2">
+    <div class="insight-card"><span class="insight-num">10–13%</span><span class="insight-label">of monthly call volume</span></div>
+    <div class="insight-card"><span class="insight-num">12%</span><span class="insight-label">call escalation per month</span></div>
+    <div class="insight-card"><span class="insight-num">43%</span><span class="insight-label">of hold-related calls were about cheque releases</span></div>
+    <div class="insight-card"><span class="insight-num">70%</span><span class="insight-label">of agents’ call time on these calls went to explaining the policy</span></div>
+  </div>
+  <div class="prose" style="margin-top:24px"><p>Holds on recurring cheques from the same employer upset clients in particular. Requests from new clients, and from clients who didn’t meet the release criteria, remained a significant reason for calls.</p></div>
+</section>
+
+<section class="cs-section" id="s-discovery">
+  <span class="cs-step-num" aria-hidden="true">02</span>
+  <h2 class="cs-step-title">Uncovering the root cause</h2>
+  <p class="cs-step-intro">We went through client feedback, CX analytics, call volumes and monthly complaints, and mapped the experience for both clients and agents.</p>
+  <figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/journey.jpg" alt="Journey map of clients calling after noticing a hold or an NSF charge, and agents explaining the policy and assessing release amounts" style="min-width:640px"></div><figcaption>Current-state journey map, first two stages.</figcaption></figure>
+  <blockquote class="quote-callout"><span class="quote-callout-label">Client feedback</span><p class="quote-callout-text">“Not everyone has the luxury of not living paycheque to paycheque. A more personal approach to how you treat your clients would go a long way.”</p></blockquote>
+  <h3 class="cs-subhead">Our policy didn’t match clients’ mental model</h3>
+  <div class="principles-row">
+    <div class="principle-card"><div class="principle-icon green"></div><div class="principle-title">Policy doesn’t fit behaviour</div><p class="principle-desc">Agents struggled to explain it and clients struggled to understand it.</p></div>
+    <div class="principle-card"><div class="principle-icon slate"></div><div class="principle-title">Changes feel like a penalty</div><p class="principle-desc">Inconsistent release amounts created frustration, with no visible cause.</p></div>
+    <div class="principle-card"><div class="principle-icon khaki"></div><div class="principle-title">No notice</div><p class="principle-desc">Clients weren’t told about updates and were caught by NSF fees and bounced cheques.</p></div>
+  </div>
+</section>
+
+<section class="cs-section" id="s-solutions">
+  <span class="cs-step-num" aria-hidden="true">03</span>
+  <h2 class="cs-step-title">Solutions workshop</h2>
+  <p class="cs-step-intro">We turned the three pain points into opportunity areas and ran a 1.5 hour workshop with web, mobile, support and operations.</p>
+  <div class="principles-row">
+    <div class="principle-card"><div class="principle-title">Simplify</div><p class="principle-desc">How might we simplify our hold policy so agents can explain it and clients can understand it?</p></div>
+    <div class="principle-card"><div class="principle-title">Recover</div><p class="principle-desc">How might we help clients recover from negative experiences, such as NSF, caused by the policy?</p></div>
+    <div class="principle-card"><div class="principle-title">Prevent</div><p class="principle-desc">How might we prevent clients from going through the same experience again?</p></div>
+  </div>
+  <figure class="hp-fig diagram-card"><img src="assets/ideas.jpg" alt="Workshop board of sticky notes grouped under Simplify, Recover and Prevent"><figcaption>Idea generation and voting.</figcaption></figure>
+  <figure class="hp-fig diagram-card"><img src="assets/synthesis.jpg" alt="Synthesis of ideas into policy changes, communication and transparency, and proactive measures"><figcaption>Synthesis: policy, communication and proactive measures.</figcaption></figure>
+
+  <h3 class="cs-subhead">Future-state experience</h3>
+  <ol class="hp-steps">
+    <li><strong>Onboarding</strong><span>The Hold Policy is shared up front in clear language.</span></li>
+    <li><strong>Deposit</strong><span>Consistent messaging across mobile cheque deposit, ABM and EFT shows available funds and the release date right away.</span></li>
+    <li><strong>While held</strong><span>Balance and held amount are visible, a chatbot gives hold status, and alerts cover auto-hold movements and release.</span></li>
+    <li><strong>Payments</strong><span>Ken is warned ahead of a scheduled payment he may not cover, offered overdraft protection if eligible, and can get a one-time release without calling.</span></li>
+  </ol>
+
+  <h3 class="cs-subhead">A phased recommendation</h3>
+  <div class="hp-scroll"><table>
+    <tr><th>Phase</th><th>Objective</th><th>Key results targeted</th></tr>
+    <tr><td><strong>1 · Quick wins</strong><br>Communication and education</td><td>Give clients transparency and awareness</td><td>Less agent time spent explaining; fewer front-line calls and complaints</td></tr>
+    <tr><td><strong>2 · Enhancement</strong><br>Prevention and automation</td><td>Help clients avoid negative experiences</td><td>Fewer NSF reversal calls; lower fraud losses</td></tr>
+    <tr><td><strong>3 · Reimagine</strong><br>The new Hold Policy</td><td>Personalize the approach to holds</td><td>Fewer funds release calls; faster cheque processing; better NPS impact score</td></tr>
+  </table></div>
+</section>
+
+<section class="cs-section" id="s-delivery">
+  <span class="cs-step-num" aria-hidden="true">04</span>
+  <h2 class="cs-step-title">Delivery and design explorations</h2>
+  <p class="cs-step-intro">Onboarding communications, terms and FAQ updates were delivered first. We then explored how web and mobile could show what is actually available.</p>
+  <div class="hp-shots">
+    <figure class="hp-fig diagram-card" style="margin:0"><img src="assets/deposit.jpg" alt="Two mobile cheque deposit screens, one with some funds available and one with none"><figcaption>Mobile: availability shown before the client confirms a deposit.</figcaption></figure>
+    <figure class="hp-fig diagram-card" style="margin:0"><img src="assets/balance.jpg" alt="Web account overview showing available balance and the amount on hold"><figcaption>Web: available balance and held amount on the account overview.</figcaption></figure>
+  </div>
+</section>
+
+<section class="cs-section" id="s-results">
+  <span class="cs-step-num" aria-hidden="true">05</span>
+  <h2 class="cs-step-title">Results since then</h2>
+  <div class="metrics-card"><div class="metric-cell" style="grid-column:1/-1"><span class="metric-tag">Hold Policy calls</span><span class="metric-value">−37%</span><span class="metric-label">Decrease since the work began</span></div></div>
+  <h3 class="cs-subhead">There is more to do</h3>
+  <div class="prose"><ul>
+    <li>Self-serve funds release.</li>
+    <li>Revised client tiers so more clients get higher limits.</li>
+    <li>A shorter hold: business leads were investigating with Fraud whether 5 days could become 3.</li>
+    <li>Overdraft protection as another answer to funds availability.</li>
+  </ul></div>
+</section>
+</main>
+</div>
+
+<div class="next-project-bar"><div><span class="next-label">Next Project</span><div class="next-title">Onboarding Revamp Pitch</div></div><a href="case-onboarding.html" class="btn">View Case Study →</a></div>
+<footer class="site-footer"><span class="footer-logo">bc.</span><span class="footer-copy">All Rights Reserved</span></footer>
+<script>
+const items=document.querySelectorAll('.cs-toc-item');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)items.forEach(i=>i.classList.toggle('active',i.dataset.section===e.target.id))}),{rootMargin:'-20% 0px -65% 0px'});
+document.querySelectorAll('.cs-section').forEach(s=>io.observe(s));
+</script>
+</body>
+</html>
