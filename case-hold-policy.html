@@ -44,15 +44,15 @@
 <header class="cs-hero">
   <div class="cs-hero-meta"><span class="cs-category">Service Design</span><span class="cs-meta-dot">·</span><span class="cs-category">Banking</span><span class="cs-meta-dot">·</span><span class="cs-category">Tangerine</span></div>
   <h1 class="cs-title">Making cheque holds<br>understandable</h1>
-  <p class="prose" style="font-size:1rem;">Tangerine’s Hold Policy was a top 10 NPS detractor and call driver. I traced why clients felt penalized, then set out a phased plan to explain, prevent and rethink holds.</p>
+  <p class="prose" style="font-size:1rem;">Clients weren’t only upset that their money was on hold. They felt penalized by a policy that agents struggled to explain. I traced why, then led a phased plan to explain, prevent and rethink holds.</p>
   <div class="cs-summary-grid">
     <div class="cs-summary-cell"><span class="cs-summary-label">Company</span><span class="cs-summary-value">Tangerine</span></div>
     <div class="cs-summary-cell"><span class="cs-summary-label">My Role</span><span class="cs-summary-value">Sr. Manager of Service Design</span></div>
-    <div class="cs-summary-cell"><span class="cs-summary-label">Outcome</span><span class="cs-summary-value accent">37% fewer Hold Policy calls</span></div>
+    <div class="cs-summary-cell"><span class="cs-summary-label">Outcome</span><span class="cs-summary-value accent">Fewer Hold Policy calls</span></div>
   </div>
 </header>
 
-<div class="cs-banner cs-banner-hold"><p>“Why can I only use $500 of my $2,000 pay cheque?”</p><span class="cs-category" style="color:var(--cream);margin-top:16px">Ken’s question, from the client story</span></div>
+<div class="cs-banner cs-banner-hold"><p>“Why can I only use $500 of my $2,000 paycheque?”</p><span class="cs-category" style="color:var(--cream);margin-top:16px">Ken’s question, from a fictional client story</span></div>
 
 <div class="cs-body">
 <nav class="cs-toc" aria-label="Page sections">
@@ -67,68 +67,51 @@
 <section class="cs-section" id="s-context">
   <span class="cs-step-num" aria-hidden="true">01</span>
   <h2 class="cs-step-title">Context</h2>
-  <p class="cs-step-intro">A hold lets a bank keep a non-guaranteed deposit for five business days while it clears. It is common in banking, and at Tangerine it kept driving complaints.</p>
-  <span class="cs-eyebrow">Active CX priorities</span>
-  <div class="hp-scroll"><table>
-    <tr><th>Rank</th><th>Priority</th><th>Key areas</th><th>RTNPS impact</th></tr>
-    <tr><td>1</td><td>Fraud</td><td>Notification, real-time reporting, case management</td><td>−4.89</td></tr>
-    <tr class="on"><td>2</td><td>Hold Policy</td><td>Education, notification, funds release, overdraft and NSF impact</td><td>−1.35</td></tr>
-    <tr><td>3</td><td>Login</td><td>Passwords, credential management, threat detection</td><td>−0.86</td></tr>
-    <tr><td>4</td><td>Usability</td><td>Loading time, way-finding, omni-experience</td><td>−1.59</td></tr>
-  </table></div>
+  <p class="cs-step-intro">A hold lets a bank keep a non-guaranteed deposit for five business days while it clears. It is common in banking, but at Tangerine it was one of the top 10 call drivers and a source of negative client feedback.</p>
+  <div class="prose"><p>Clients were placed in tiers based on their relationship with the bank. Each tier had its own hold rules and release amount, so a change in tier could change how much of a deposit a client could use.</p></div>
 
   <h3 class="cs-subhead">Ken’s story</h3>
-  <div class="prose"><p>Ken has been a client for over five years, has a credit score of 780, recently switched to cheque payroll and has no Tangerine savings account. (Simplified current-state story.)</p></div>
-  <figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/ken-story.jpg" alt="Current-state client story. Ken deposits a $2,000 pay cheque and only $500 is available. He contacts Tangerine and the agent explains his client tier was reassessed. Ken feels penalized and asks for more to be released. The agent struggles to explain why and grants a one-time exception. Ken hangs up feeling it is unfair and his loyalty is not valued." style="min-width:760px"></div><figcaption>Current-state client story. Click to enlarge.</figcaption></figure>
+  <div class="prose"><p>Ken is a fictional client. His story reflects experiences shared by many Tangerine clients. He has been a client for over five years, has a credit score of 780, recently switched to cheque payroll and has no Tangerine savings account.</p></div>
+  <figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/ken-story.jpg" alt="Current-state client story. Ken deposits a $2,000 paycheque and only $500 is available. He contacts Tangerine and the agent explains his client tier was reassessed. Ken feels penalized and asks for more to be released. The agent struggles to explain why and grants a one-time exception. Ken hangs up feeling it is unfair and his loyalty is not valued." style="min-width:760px"></div><figcaption>Current-state client story. Click to enlarge.</figcaption></figure>
 
   <h3 class="cs-subhead">What it cost the business</h3>
-  <div class="insight-grid-2">
-    <div class="insight-card"><span class="insight-num">10–13%</span><span class="insight-label">of monthly call volume</span></div>
-    <div class="insight-card"><span class="insight-num">12%</span><span class="insight-label">call escalation per month</span></div>
-    <div class="insight-card"><span class="insight-num">43%</span><span class="insight-label">of hold-related calls were about cheque releases</span></div>
-    <div class="insight-card"><span class="insight-num">70%</span><span class="insight-label">of agents’ call time on these calls went to explaining the policy</span></div>
-  </div>
-  <div class="prose" style="margin-top:24px"><p>Holds on recurring cheques from the same employer upset clients in particular. Requests from new clients, and from clients who didn’t meet the release criteria, remained a significant reason for calls.</p></div>
+  <div class="prose"><p>Holds generated a steady stream of calls, and some were escalated. Many were about releasing cheque funds, and agents spent most of their time on these calls explaining the policy.</p><p>Clients were particularly upset by holds on recurring cheques from the same employer. Release requests from new clients, and from clients who didn’t meet the release criteria, were also a significant reason for calls.</p></div>
 </section>
 
 <section class="cs-section" id="s-discovery">
   <span class="cs-step-num" aria-hidden="true">02</span>
   <h2 class="cs-step-title">Uncovering the root cause</h2>
-  <p class="cs-step-intro">Working with the respective business leads, I learned and gathered resources around the current hold policy: how and when money gets held, what influences how much a client gets access to, what type of funds would get held, etc.<br><br>I’ve also looked through client feedback and listened to calls to uncover where we’re seeing the highest number of complaints.</p>
-  <figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/journey-current.jpg" alt="Current-state journey map for clients without collateral. Clients call after noticing a hold or an NSF charge, try to understand why, and ask for a release; agents struggle to explain the policy and some calls are escalated. The map includes client quotes, call data and How Might We opportunities." style="min-width:1400px"></div><figcaption>Current-state journey map: client without collateral. Click to enlarge.</figcaption></figure>
-  <blockquote class="quote-callout"><span class="quote-callout-label">Client feedback</span><p class="quote-callout-text">“Not everyone has the luxury of not living paycheque to paycheque. A more personal approach to how you treat your clients would go a long way.”</p></blockquote>
-  <h3 class="cs-subhead">Our policy didn’t match clients’ mental model</h3>
+  <p class="cs-step-intro">I worked with business leads to understand how the policy worked: when money is held, what determines how much a client can access, and which funds are affected.<br><br>I then reviewed 3–6 months of client feedback and listened to calls to find what drove the most complaints. One message was that clients who rely on each paycheque wanted to be treated more personally.<br><br>I mapped the findings onto the journey of clients without collateral, meaning those with fewer deposits at Tangerine. From the feedback and the journey map, I inferred three reasons holds caused so much frustration.</p>
+  <h3 class="cs-subhead">The policy didn’t match clients’ mental model</h3>
   <div class="principles-row">
     <div class="principle-card"><div class="principle-icon green"></div><div class="principle-title">Policy doesn’t fit behaviour</div><p class="principle-desc">Agents struggled to explain it and clients struggled to understand it.</p></div>
     <div class="principle-card"><div class="principle-icon slate"></div><div class="principle-title">Changes feel like a penalty</div><p class="principle-desc">Inconsistent release amounts created frustration, with no visible cause.</p></div>
-    <div class="principle-card"><div class="principle-icon khaki"></div><div class="principle-title">No notice</div><p class="principle-desc">Clients weren’t told about updates and were caught by NSF fees and bounced cheques.</p></div>
+    <div class="principle-card"><div class="principle-icon khaki"></div><div class="principle-title">No notice</div><p class="principle-desc">Clients weren’t told about updates and were caught off guard by non-sufficient funds (NSF) fees and bounced cheques.</p></div>
   </div>
 </section>
 
 <section class="cs-section" id="s-solutions">
   <span class="cs-step-num" aria-hidden="true">03</span>
   <h2 class="cs-step-title">Solutions workshop</h2>
-  <p class="cs-step-intro">Once the current state pain points were clear, I was able to prioritize areas to improve on based on quantitative and CX data, that includes call volume, monthly complaints, client feedback, call listening, etc.<br><br>I led the teams through an ideation workshop that pushed the team to think beyond UI solutions. We looked at process improvement, policy update/improvement, and other forms of digital solutions (ex. notifications).</p>
+  <p class="cs-step-intro">Once the current-state pain points were clear, I prioritized them using call volume, monthly complaints, client feedback and call listening.<br><br>I brought together the mobile and web product teams, operations leads and the business team that owns the policy. I led them through an ideation workshop that pushed the team beyond UI fixes to process, policy and digital solutions such as notifications.</p>
   <div class="principles-row">
     <div class="principle-card"><div class="principle-title">Simplify</div><p class="principle-desc">How might we simplify our hold policy so agents can explain it and clients can understand it?</p></div>
-    <div class="principle-card"><div class="principle-title">Recover</div><p class="principle-desc">How might we help clients recover from negative experiences, such as NSF, caused by the policy?</p></div>
+    <div class="principle-card"><div class="principle-title">Recover</div><p class="principle-desc">How might we help clients recover from negative experiences, such as NSF fees, caused by the policy?</p></div>
     <div class="principle-card"><div class="principle-title">Prevent</div><p class="principle-desc">How might we prevent clients from going through the same experience again?</p></div>
   </div>
-  <figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/workshop.jpg" alt="Hold Policy co-creation session board: agenda, expected outcomes, client pain points, brainstorming rules, idea generation under Simplify, Recover and Prevent with voting, and a synthesis into policy changes, communication and transparency, and proactive measures." style="min-width:1800px"></div><figcaption>Co-creation session board. Click to enlarge.</figcaption></figure>
 
   <h3 class="cs-subhead">Future-state experience</h3>
-  <div class="prose"><p>The future state changes the experience from reacting to a hold to being prepared for it. Ken knows the policy from the start, sees what’s available and when the rest will be released, is warned before a payment is at risk, and can get funds released without calling. For the business, that means aiming for fewer calls and complaints, less agent time spent explaining the policy and fewer NSF reversals.</p><p>Not all of this can be built at once, so the future state became the destination for a phased recommendation: communication and education first, then prevention and automation, and finally a new Hold Policy.</p></div>
+  <div class="prose"><p>The future state changes the experience from reacting to a hold to being prepared for it. Ken knows the policy from the start, sees what’s available and when the rest will be released, is warned before a payment is at risk, and can get funds released without calling. For the business, that means aiming for fewer calls and complaints, less agent time spent explaining the policy and fewer NSF reversals.</p></div>
   <figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/ken-future.jpg" alt="Future-state story across onboarding, funds deposited, and money movement and funds released. The Hold Policy is shared up front. Ken sees consistent messaging, his available balance, what is on hold and the release date; he gets alerts and a chatbot gives hold status. Before a scheduled payment he may not cover, he is notified, offered overdraft protection if eligible, and granted a one-time release without calling." style="min-width:760px"></div><figcaption>Future state: what could have been different for Ken. Click to enlarge.</figcaption></figure>
 
   <h3 class="cs-subhead">A phased recommendation</h3>
-  <div class="prose"><p>Working with all stakeholders, I mapped out a future state map of what the new experience should be. With all the ideas that were prioritized by looking at impact and feasibility, I proposed the following phased approach: what are some immediate wins and what are the enhancements we can make one at a time based on resourcing.</p></div>
-  <figure class="hp-fig diagram-card"><div class="hp-scroll" style="margin:0"><img src="assets/phases.jpg" alt="Phase 1, Quick Wins (Communication and Education): provide transparency and awareness on Hold Policy; reduce agent time spent educating clients and decrease related front-line calls and complaints. Phase 2, Enhancement (Prevention and Automation): help clients avoid negative experiences; decrease NSF reversal calls and fraud losses. Phase 3, Reimagine (The New Hold Policy): create a personalized approach; decrease funds release calls, reduce cheque processing time and improve NPS impact score." style="min-width:760px"></div><figcaption>Phased approach summary. Click to enlarge.</figcaption></figure>
+  <div class="prose"><p>Not all of this could be built at once. With stakeholders, I mapped the future state, prioritized ideas by impact and feasibility, and proposed three phases, starting with quick wins: communication and education first, then prevention and automation, and finally a new Hold Policy.</p></div>
 </section>
 
 <section class="cs-section" id="s-delivery">
   <span class="cs-step-num" aria-hidden="true">04</span>
-  <h2 class="cs-step-title">Delivery and design explorations</h2>
-  <p class="cs-step-intro">Onboarding communications, terms and FAQ updates were delivered first. I then explored how web and mobile could show what is actually available.</p>
+  <h2 class="cs-step-title">Delivery</h2>
+  <p class="cs-step-intro">Onboarding communications, terms and FAQ updates were delivered first.<br><br>The research and workshop also influenced the business team’s review of the client tiers. They adjusted release amounts using additional criteria, which made the policy more lenient while keeping fraud protection top of mind.<br><br>I explored how web and mobile could show clients what is actually available, and those screens launched.</p>
   <div class="hp-shots">
     <figure class="hp-fig diagram-card" style="margin:0"><img src="assets/deposit.jpg" alt="Two mobile cheque deposit screens, one with some funds available and one with none"><figcaption>Mobile: availability shown before the client confirms a deposit.</figcaption></figure>
     <figure class="hp-fig diagram-card" style="margin:0"><img src="assets/balance.jpg" alt="Web account overview showing available balance and the amount on hold"><figcaption>Web: available balance and held amount on the account overview.</figcaption></figure>
@@ -138,12 +121,13 @@
 <section class="cs-section" id="s-results">
   <span class="cs-step-num" aria-hidden="true">05</span>
   <h2 class="cs-step-title">Results since then</h2>
-  <div class="hp-stat"><span class="hp-stat-num">37%</span><p><strong>Fewer Hold Policy calls since this work began.</strong> These calls had made up 10–13% of monthly call volume, with 70% of agents’ time on them spent explaining the policy.</p></div>
+  <p class="cs-step-intro">Hold Policy calls dropped after the communications and client tier updates.</p>
+  <h3 class="cs-subhead">Limitations</h3>
+  <div class="prose"><p>This work drew on existing feedback and calls. I didn’t interview clients or agents, and the screens weren’t tested. Next, I would do both.</p></div>
   <h3 class="cs-subhead">There is more to do</h3>
   <div class="prose"><p>The solutions workshop left us with more than one round of work. These are some of the ideas that came out of it, which the team agreed to investigate and explore further as the next opportunities to make holds easier on clients.</p><ul>
     <li>Self-serve funds release.</li>
-    <li>Revised client tiers so more clients get higher limits.</li>
-    <li>A shorter hold: business leads were investigating with Fraud whether 5 days could become 3.</li>
+    <li>A shorter hold period, which business leads were investigating with Fraud.</li>
     <li>Overdraft protection as another answer to funds availability.</li>
   </ul></div>
 </section>
